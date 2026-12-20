@@ -1,0 +1,4 @@
+interface:
+  display_name: "劇情式音樂影片製作"
+  short_description: "依歌曲對詞分鏡，固定角色與場景，檢查首幀、片長與生成點數"
+  default_prompt: "請用 $story-mv-flow 把這首歌規劃成劇情 MV，先提供分鏡、首幀提示詞與點數估算。"

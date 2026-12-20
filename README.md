@@ -12,6 +12,7 @@
 | `shutdown` | 「收工」「下班」 | 改寫 `handoff.md`、commit＋push、寫 Obsidian，提醒 chezmoi 同步 |
 | `office-docs` | 「做成 Word／PPT／Excel」 | 產生 .docx／.pptx／.xlsx，中文字型不跑掉，轉圖目視檢查版面 |
 | `grilling` | 「grill 我這個計畫」 | 動工前一輪一輪追問，直到沒有隱含假設（[mattpocock/skills](https://github.com/mattpocock/skills)，MIT） |
+| [`story-mv-flow`](skills/story-mv-flow/SKILL.md) | 「依校歌規劃劇情 MV」 | 對詞分鏡、固定角色與場景、撰寫首幀及運鏡提示詞，附 Python 片長與點數檢查程式 |
 
 ## 整套怎麼運作
 
